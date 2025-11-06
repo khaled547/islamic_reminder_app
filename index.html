@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+    <title>Daily Islamic Reminder</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri&family=Noto+Sans+Bengali&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-br from-emerald-50 via-emerald-100 to-real-100 flex items-center justify-center"
+  >
+    <div
+      class="max-w-md w-full bg-white/80 backdrop-blur-xl rounded-3xl shadow-2xl p-8 text-center"
+    >
+      <header>
+        <div id="x1F319"></div>
+        <h1 class="text-2xl font-semibold text-emerald-800 mb-4">
+          Daily Islamic Reminder
+        </h1>
+      </header>
+
+      <main>
+        <section
+          class="reminder-card max-w-md mx-auto mt-10 p-6 bg-white rounded-2xl shadow-lg text-center"
+        >
+          <div
+            id="reminderText"
+            class="text-gray-700 italic"
+            style="font-family: 'Noto Sans Bengali', sans-serif"
+          ></div>
+          <div
+            id="reminderArabic"
+            class="text-4xl font-semibold text-gray-700 my-6 min-h-[3rem] transition-opacity duration-500 ease-in-out"
+            style="
+              font-family: 'Amiri', serif;
+              direction: rtl;
+              text-align: center;
+            "
+          ></div>
+
+          <button
+            id="nextBtn"
+            class="mt-5 px-6 py-3 rounded-full bg-gradient-to-r from-emerald-600 to-teal-500 text-white font-semibold hover:from-emerald-600 hover:to-teal-800 active:scale-95 transition-transform duration-200"
+          >
+            Next Reminder
+          </button>
+        </section>
+
+        <!--Today Info-->
+        <section class="mt-6">
+          <p class="text-gray-500 text-sm mb-2">
+            Today : <span id="todayDate"></span>
+          </p>
+          <ul class="grid grid-cols-2 gap-y-2 mt-4 text-sm text-gray-700">
+            <li>Fajr: <span id="fajrTime"></span></li>
+            <li>Dhuhr: <span id="dhuhrTime"></span></li>
+            <li>Asr: <span id="asrTime"></span></li>
+            <li>Maghrib: <span id="maghribTime"></span></li>
+            <li>Isha: <span id="ishaTime"></span></li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="mt-6 text-gray-500 text-xs">
+        Made with ❤️ by Ilma Creative Agency
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
